@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Roboto';
+  letter-spacing: 1px;
+}
+
+.main-login{
+  background-color: #0c1118;
+  color: white;
+  width: 100vw;
+  height: 100vh;
+  padding: 50px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.esquerda{
+  width: 50vw;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.esquerda h2{
+  font-size: 40px;
+  color: #8d22ff;
+  text-shadow: 0 0 8px #b565ff81;
+  animation: brilho 2.5s ease-in-out infinite;
+}
+
+.alienzin {
+  position: relative;
+  width: 35vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alienzin img{
+  position: relative;
+  z-index: 1;
+  width: 400px;
+  animation: flutuarAlienzin 2s ease-in-out infinite;
+}
+
+.alienzin::before {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: rgba(141, 34, 255, 0.681);
+  border-radius: 50%;
+  filter: blur(70px);
+  z-index: 0;
+  animation: pulsar 4s ease-in-out infinite;
+}
+
+.alienzin:hover{
+  transform: scale(1.05);
+}
+
+
+.direita{
+  width: 50vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cardzin{
+  background-color: #161b22;
+  width: 60%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 30px 40px ;
+  border-radius: 20px;
+  box-shadow: 0px 10px 40px black;
+}
+
+.cardzin h1{
+  color: #8d22ff;
+  text-shadow: 0 0 8px #b565ff81;
+  animation: brilho 2.5s ease-in-out infinite;
+  font-weight: 800;
+  margin: 0;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: center;
+}
+
+
+.cardzin label{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  
+  font-weight: 500;
+  color: white;
+  text-shadow: 0 0 8px #b565ff81;
+  animation: brilho 2.5s ease-in-out infinite;
+  margin-bottom: 4px;
+}
+
+.cardzin input{
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  padding: 15px;
+  width: 100%;
+  background-color: #333a44;
+  color: white;
+  box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.513);
+}
+
+.cardzin input::placeholder {
+  color: white;
+}
+
+.cardzin input:hover{
+  transform: scale(1.01);
+}
+
+.cardzin button{
+  border: none;
+  border-radius: 40px;
+  padding: 15px;
+  width: 100%;
+  background-color: #8d22ff;
+  box-shadow: 0px 4px 24px rgba(184, 133, 255, 0.482);
+  cursor: pointer;
+  
+  font-size: 14px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  
+}
+
+.cardzin button:hover{
+  background-color: #c69aff;
+  color: #8d22ff;
+  transform: scale(1.05);
+}
+
+.cardzin button:active {
+  transform: scale(0.95);
+  box-shadow: 0px 2px 10px rgba(141, 34, 255, 0.5);
+}
+
+.cardzin a{
+  text-decoration: none;
+  color: #8d22ff;
+  text-shadow: 0 0 8px #b565ff81;
+  animation: brilho 2.5s ease-in-out infinite;
+  font-weight: 500;
+}
+
+@keyframes flutuarAlienzin {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+
+@media only screen and (max-width: 950px) {
+  .cardzin{
+    width: 85%;
+  }
+
+  .alienzin img{
+    width: 30vw;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .main-login{
+    flex-direction: column;
+    padding: 0;
+    gap: 20px;
+  }
+  
+  .esquerda h2{
+    display: none;
+  }
+
+  .esquerda{
+    width: 100%;
+    height: auto;
+  }
+
+  .direita{
+    width: 100%;
+    height: auto;
+  }
+
+  .cardzin{
+    width: 90%;
+  }
+
+   .alienzin img{
+    width: 60vw;
+  }
+
+}
